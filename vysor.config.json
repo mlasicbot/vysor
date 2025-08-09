@@ -1,0 +1,17 @@
+{
+  "planner": {
+    "baseUrl": "http://127.0.0.1:8000",
+    "maxIterations": 10,
+    "timeout": 30000
+  },
+  "ui": {
+    "maxContextItems": 10,
+    "autoFocus": true,
+    "showLineNumbers": true
+  },
+  "fileOperations": {
+    "maxFileSize": "1MB",
+    "allowedExtensions": [".v", ".sv", ".vhd", ".vhdl", ".py", ".js", ".ts", ".json", ".md", ".txt"],
+    "excludePatterns": ["node_modules", "__pycache__", ".git", "*.pyc"]
+  }
+}
